@@ -1,0 +1,24 @@
+# Local secrets and machine-specific config
+config.env
+tokens.txt
+.secrets/
+
+# Runtime state and logs
+.state/
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local assistant/editor state
+.aider.*
+.claude/
+.codex
+.agents/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
