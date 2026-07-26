@@ -1,6 +1,16 @@
-# 签到启动器
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="签到启动器按计划串行执行任务并统一记录结果">
+</p>
 
-`bash + python` 的小任务调度器：`start.sh` 按顺序跑 `tasks/` 里的脚本，统一管 **日志、随机延迟、单日限次、锁文件、桌面通知**。
+<p align="center"><strong>一个小而稳的 Bash + Python 签到调度器：顺序执行、单日限次、并发加锁、统一日志。</strong></p>
+
+<p align="center">
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#任务说明">任务</a> ·
+  <a href="#日志与状态">状态</a> ·
+  <a href="#网络诊断">诊断</a> ·
+  <a href="#添加新任务">扩展</a>
+</p>
 
 当前可用任务：
 
@@ -14,8 +24,6 @@ cp config.env.example config.env
 # 编辑 config.env 与 tokens.txt
 ./start.sh
 ```
-
----
 
 ## 功能
 
